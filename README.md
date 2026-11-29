@@ -13,7 +13,7 @@
 
   <div>
 <p align="center">
-we fb & follow people if we think your github looks cool
+not very active anymore
 </div>
 </p>
       <div>
@@ -24,19 +24,19 @@ we fb & follow people if we think your github looks cool
 </p>
     <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=fqnchntjdadqds28t9gpr09oy&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=fqnchntjdadqds28t9gpr09oy&cover_image=false&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=false&bar_color=ffffff">
+  
   </a>
 </p>
   </div>
   <p align="center">
-call us doom/JUICE/nico, michael or dark.
+michael or nolan
   
   <div>
     
 
   <div>
     <p align="center">
-bodily 17
+17
     
   <div>
     <p align="center">
@@ -50,15 +50,15 @@ srdoomspire on (most) platforms
 </p>
   <div>
 <p align="center">
-𝘄𝗲 𝗮𝗿𝗲 𝗮 𝘀𝘆𝘀𝘁𝗲𝗺. osdd-1b
+introject heavy system
   
   <div>
     <p align="center">
- we aren't too fond of doubles, since it could lead to identity issues. preferably for our safety, we'll just hide/block you.
+ 
     
   <div>
     <p align="center">
-𝗵𝗲/𝗵𝗶𝗺 strictly
+𝗵𝗲/𝗵𝗶𝗺 mlm
     
   <div>
     
@@ -70,18 +70,18 @@ srdoomspire on (most) platforms
 </p>
   <div>
     <p align="center">
- 𝗮𝗿𝘁𝗶𝘀𝘁 & 𝗮𝗻𝗶𝗺𝗮𝘁𝗼𝗿
+ 𝗮𝗿𝘁𝗶𝘀𝘁 + 𝗮𝗻𝗶𝗺𝗮𝘁𝗼𝗿
     
   <div>
     <p align="center">
-47k+ ON tiktok | 13k+ ON yt 
+47k+ ON tiktok | 17k+ ON yt 
 
   <div>
    
 </p>
   <div>
     <p align="center">
- DNI proshippers, 13> & 25+, basic criteria
+ DNI pro/darkshippers, 14> & 25+, basic criteria
   </p>
 
 <p align="center">
@@ -102,7 +102,7 @@ we're socially anxious
     
   <div>
     <p align="center"> 
-our skins aren't cosplays, they're alters, thank you.
+our skins aren't cosplays; they're alters
   </p>
 
   <div>
@@ -111,7 +111,7 @@ our skins aren't cosplays, they're alters, thank you.
   <img src="https://gifcity.carrd.co/assets/images/gallery61/b872dd34.gif?v=20a350bf" /><img src="https://nustuff.carrd.co/assets/images/gallery13/51009c6c.png?v=0a15e1db" /><img src="https://gifcity.carrd.co/assets/images/gallery85/30796f13.gif?v=20a350bf"/><img src="https://64.media.tumblr.com/3877d89b8ee99f3b2f9dc3a23088304a/tumblr_pbb8boDMGJ1xz2nuuo4_100.png" /><img src="https://nustuff.carrd.co/assets/images/gallery05/5ed847e1.jpg?v=0a15e1db" />
 </p>
 <p align="center">
-    <img src="https://biscuit.crd.co/assets/images/gallery48/a6522d9e.gif?v=edffcd2f"/><img src="https://adriansblinkiecollection.neocities.org/z24.gif"/><img src="https://pix.crd.co/assets/images/gallery09/812f2e92.gif?v=15eb4270"/><img src="https://sillyblinkies.nekoweb.org/blinkies/17776.gif"/>
+    <img src="https://adriansblinkiecollection.neocities.org/z24.gif"/><img src="https://pix.crd.co/assets/images/gallery09/812f2e92.gif?v=15eb4270"/><img src="https://sillyblinkies.nekoweb.org/blinkies/17776.gif"/>
     </div>
 <p align="center">
     <img src="https://gifcity.carrd.co/assets/images/gallery48/abd714f5.gif?v=49efbe4c"/>
@@ -120,21 +120,20 @@ our skins aren't cosplays, they're alters, thank you.
  𝗫𝗧𝗥𝗔. 𝗜𝗡𝗙𝗢 [𝟭]
  <div>
    <p align="center">
-c-links: TSC, TDL, "JUICE", wifies & green.
+very source attached
    
  <div>
    <p align="center">
-d/a dupes DNI.
 
  <div>
      
-   <p align="center">check my strawpage: https://srdoomspire.straw.page/ (for more info about me)</p>
+   <p align="center">check out my strawpage: https://srdoomspire.straw.page/ </p>
 
 <div>
     
   <div>
     <p align="center">
- ENG/rus speaker
+ eng/rus
  </p>
 <p align="center">
     <img src="https://adriansblinkiecollection.neocities.org/y32.gif"/><img src="https://adriansblinkiecollection.neocities.org/x49.gif"/><img src="https://adriansblinkiecollection.neocities.org/y8.gif"/><img src="https://adriansblinkiecollection.neocities.org/x30.gif"/>
@@ -153,15 +152,15 @@ d/a dupes DNI.
    
 <div>
   <p align="center">
-hyperfixation(s): 17776, animation vs, tornadoes & weaponry.
+i really like 17776 and tons of other shit
   
 <div>
   <p align="center">
-interests: spongebob, roblox, madcom, fnf, homestuck, ut/dt, mandela catalogue, tadc, law of talos/endzone tournament, object shows & more.
+future stormchaser & tattoo artist
       
 <div>
   <p align="center">
-taken by ‹ binarycircuits 𝟹
+taken by  my awesome bf ‹ binarycircuits 𝟹
 </p>
   
   <div>
@@ -171,12 +170,12 @@ taken by ‹ binarycircuits 𝟹
 </p>
   <div>
 <p align="center">
-𝙇𝘼𝙎𝙏𝙇𝙔
+lastly
 <div>
     <p align="center">
         <img src="https://pixelsafari.neocities.org/stamps/baddecisions.png"/><img src="https://pixelsafari.neocities.org/stamps/more/storm.png"/><img src="https://pixelsafari.neocities.org/stamps/truth.png"/><img src="https://pixelsafari.neocities.org/stamps/more/pluto.jpg"/>
   <p align="center">
-we aren't the greatest with small talk, don't expect much out of us.
+we aren't the greatest with small talk so we may seemingly ego you, no hard feelings
 
 <div>
   <p align="center">
